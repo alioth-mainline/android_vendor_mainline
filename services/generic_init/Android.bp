@@ -164,7 +164,6 @@ libgeneric_init_cc_defaults {
         },
     },
     static_libs: [
-        "libapexd_flags",
         "libinit_flags",
         "libavb",
         "libavf_cc_flags",
@@ -236,7 +235,6 @@ cc_defaults {
     },
     static_libs: [
         "libinit_flags",
-        "libueventd_flags",
     ],
 
     target: {
@@ -342,7 +340,6 @@ cc_defaults {
     ],
 
     static_libs: [
-        "libapexd_flags",
         "libfs_avb",
         "libavf_cc_flags",
         "libfs_mgr",
@@ -364,7 +361,6 @@ cc_defaults {
         "libbootloader_message",
     ] + [
         "libinit_flags",
-        "libueventd_flags",
     ],
     proto: {
         type: "lite",
